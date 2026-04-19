@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buyer Dashboard - Blue Carbon Marketplace</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body data-theme="dark">
+    <header class="glass" style="margin-bottom: 40px;">
+        <div class="container">
+            <a href="#" class="logo">
+                <i class="fas fa-globe" style="color: var(--secondary);"></i>
+                Organization <span class="text-gradient">Dashboard</span>
+            </a>
+            <nav>
+                <ul>
+                    <li><span id="buyer-email" style="color: var(--text-muted); margin-right: 16px;"></span></li>
+                    <li><a href="#" id="logout-btn" class="btn btn-secondary"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="dashboard-header">
+            <div>
+                <h2>Carbon Marketplace</h2>
+                <p>Purchase verified blue carbon credits to offset your organization's footprint.</p>
+            </div>
+        </div>
+
+        <div class="stats-grid">
+            <div class="glass stat-card">
+                <div class="stat-value" id="total-purchased">0</div>
+                <div class="stat-label">Credits Purchased</div>
+            </div>
+            <div class="glass stat-card">
+                <div class="stat-value"><span id="total-carbon-offset">0</span>t</div>
+                <div class="stat-label">Total CO₂ Offset</div>
+            </div>
+        </div>
+
+        <h3 style="margin-bottom: 24px; margin-top: 40px;"><i class="fas fa-shopping-cart" style="color: var(--primary);"></i> Available Credits</h3>
+        <div class="grid" id="marketplace-grid" style="margin-bottom: 60px;">
+            <!-- Populated by JS -->
+        </div>
+
+        <div class="glass" style="padding: 30px; margin-bottom: 60px;">
+            <h3><i class="fas fa-history" style="color: var(--success); margin-right: 8px;"></i> My Purchased Credits</h3>
+            <div style="overflow-x: auto; margin-top: 20px;">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Transaction Hash</th>
+                            <th>Ecosystem</th>
+                            <th>Carbon Offset</th>
+                            <th>Purchase Date</th>
+                            <th>Certificate</th>
+                        </tr>
+                    </thead>
+                    <tbody id="buyer-credits-body">
+                        <!-- Populated by JS -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

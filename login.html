@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Blue Carbon MRV System</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body data-theme="dark">
+    <div style="min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px;">
+        <div class="glass" style="width: 100%; max-width: 450px; padding: 40px;">
+            <div style="text-align: center; margin-bottom: 30px;">
+                <a href="index.html" class="logo" style="justify-content: center; margin-bottom: 16px;">
+                    <i class="fas fa-leaf" style="color: var(--secondary);"></i>
+                    <span class="text-gradient">Blue Carbon MRV</span>
+                </a>
+                <h2>Welcome Back</h2>
+                <p>Login or Register to access the platform</p>
+            </div>
+
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="you@example.com" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="••••••••" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="role">Select Role</label>
+                    <select id="role" required>
+                        <option value="seller">Project Developer (Seller)</option>
+                        <option value="buyer">Organization (Buyer)</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px; padding: 14px;">
+                    Access Dashboard <i class="fas fa-arrow-right"></i>
+                </button>
+            </form>
+            
+            <p style="text-align: center; margin-top: 24px; font-size: 0.875rem;">
+                Don't have an account? Entering details will auto-register you.
+            </p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

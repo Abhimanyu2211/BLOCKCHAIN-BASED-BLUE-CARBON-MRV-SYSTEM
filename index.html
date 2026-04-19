@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blue Carbon MRV System</title>
+    <meta name="description" content="Secure, Transparent Carbon Credit Ecosystem using Blockchain">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body data-theme="dark">
+    <header class="glass">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-leaf" style="color: var(--secondary);"></i>
+                BlueCarbon <span class="text-gradient">MRV</span>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#how-it-works">How It Works</a></li>
+                    <li><button id="theme-toggle" class="btn btn-secondary" aria-label="Toggle Theme"><i class="fas fa-sun"></i></button></li>
+                    <li><a href="login.html" class="btn btn-primary">Login / Register</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero container">
+            <h1>Secure & Transparent <br><span class="text-gradient">Blue Carbon</span> Ecosystem</h1>
+            <p>Measure, Verify, and Trade Carbon Credits from coastal ecosystems using immutable blockchain technology.</p>
+            <div class="hero-btns">
+                <a href="login.html" class="btn btn-primary">Get Started</a>
+                <a href="#about" class="btn btn-secondary">Learn More</a>
+            </div>
+        </section>
+
+        <section id="about" class="container" style="margin-top: 60px;">
+            <div class="glass" style="padding: 40px; text-align: center;">
+                <h2>What is Blue Carbon?</h2>
+                <p style="max-width: 800px; margin: 0 auto;">
+                    Blue Carbon refers to the carbon captured and stored by the world's oceanic and coastal ecosystems, mostly by mangroves, salt marshes, and seagrasses. These ecosystems are highly efficient at sequestering carbon, capturing it up to 10 times faster than terrestrial forests.
+                </p>
+            </div>
+        </section>
+
+        <section id="features" class="container" style="margin-top: 80px;">
+            <h2 style="text-align: center; margin-bottom: 40px;">Core Features</h2>
+            <div class="grid">
+                <div class="card glass">
+                    <div class="card-icon"><i class="fas fa-satellite"></i></div>
+                    <h3 class="card-title">Carbon Measurement</h3>
+                    <p>Simulate satellite NDVI data collection to accurately estimate the carbon stored in various coastal ecosystems.</p>
+                </div>
+                <div class="card glass">
+                    <div class="card-icon"><i class="fas fa-check-double"></i></div>
+                    <h3 class="card-title">Verification System</h3>
+                    <p>Robust multi-step verification process to ensure the authenticity and accuracy of environmental data.</p>
+                </div>
+                <div class="card glass">
+                    <div class="card-icon"><i class="fas fa-link"></i></div>
+                    <h3 class="card-title">Blockchain Storage</h3>
+                    <p>Data is stored immutably using simulated blockchain hashing, ensuring records cannot be tampered with.</p>
+                </div>
+                <div class="card glass">
+                    <div class="card-icon"><i class="fas fa-exchange-alt"></i></div>
+                    <h3 class="card-title">Credit Trading</h3>
+                    <p>A transparent marketplace connecting project developers (sellers) with eco-conscious organizations (buyers).</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="how-it-works" class="container" style="margin-top: 80px; margin-bottom: 80px;">
+            <h2 style="text-align: center;">How It Works</h2>
+            <div class="steps glass" style="padding: 40px;">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div>
+                        <h3>Data Collection</h3>
+                        <p>Project owners input details about the coastal ecosystem (location, area, type).</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div>
+                        <h3>Analysis (NDVI)</h3>
+                        <p>The system simulates satellite-based NDVI analysis to calculate total Carbon Tons stored.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div>
+                        <h3>Verification</h3>
+                        <p>Data is verified against standards before it can be minted into a credit.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div>
+                        <h3>Blockchain Storage</h3>
+                        <p>The verified data is hashed and permanently stored as a block on the immutable ledger.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">5</div>
+                    <div>
+                        <h3>Trading</h3>
+                        <p>Credits are listed on the marketplace for buyers to purchase and offset their emissions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Blue Carbon MRV System. Built for demonstration.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
